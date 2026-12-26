@@ -1,0 +1,15 @@
+# Week 1 Commands (`fish` Shell on CachyOS)
+
+## 1. Workspace Setup
+```fish
+cd ~/Desktop/sec-tec
+mkdir -p week01-setup/commands week01-setup/diagrams week01-setup/scripts
+python -m venv venv
+source venv/bin/activate.fish
+pip install requests
+pip list
+git status
+git diff
+git add .
+git commit -m "Add Week 1 commands"
+git push
