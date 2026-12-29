@@ -35,3 +35,14 @@ paru -s color
 5. cat test.txt (Jo likha tha woh parha)
 6. cd .. (Bahar aaye)
 7. rm -rf practice (Practice folder delete kar diya)
+
+# Week 2 Day 2 — Permissions & Redirection
+
+- `ls -l`: File permissions (`rwx`), owner, aur group dikhata hai
+- `chmod`: File ya folder ki permissions badalta hai
+- `>` : File ko naye output se overwrite karta hai
+- `>>`: File ke aakhir mein naya output add karta hai
+- `2>` : Sirf error output (`stderr`) ko file mein bhejta hai
+- `tee -a`: Output screen par bhi dikhata hai aur file ke aakhir mein save bhi karta hai
+EOF
+
